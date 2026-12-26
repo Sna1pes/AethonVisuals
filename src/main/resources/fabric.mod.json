@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "playeraura",
+  "version": "${version}",
+  "name": "Player Aura Glow",
+  "description": "Decorative soft air glow around players with zero FPS impact.",
+  "authors": ["Player"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.playeraura.client.PlayerAuraClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
